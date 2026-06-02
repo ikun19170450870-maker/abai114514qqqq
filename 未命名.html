@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>我的世界Java版服务器 - 官方网站</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"微软雅黑",sans-serif;background:#121212;color:#eee;overflow-x:hidden}
+/* 顶部导航 */
+.top-nav{width:100%;height:70px;background:#1f1f1f;display:flex;align-items:center;justify-content:space-between;padding:0 5%;position:sticky;top:0;z-index:999;border-bottom:2px solid #4CAF50}
+.logo{font-size:26px;font-weight:bold;color:#4CAF50}
+.nav-list{display:flex;gap:35px}
+.nav-list a{color:#ccc;text-decoration:none;font-size:16px;transition:0.3s}
+.nav-list a:hover{color:#4CAF50;transform:scale(1.05)}
+/* 首页横幅 */
+.banner{width:100%;height:500px;background:linear-gradient(45deg,#222,#2d5a27,#111);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.banner h1{font-size:55px;color:#fff;text-shadow:0 0 15px #4CAF50;margin-bottom:15px}
+.banner p{font-size:20px;color:#ddd;margin-bottom:30px}
+.ip-box{padding:15px 40px;background:rgba(0,0,0,0.6);border:1px solid #4CAF50;border-radius:8px;font-size:18px}
+.copy-btn{margin-left:15px;padding:8px 20px;background:#4CAF50;border:none;color:#fff;border-radius:4px;cursor:pointer}
+/* 主体容器 */
+.container{width:90%;margin:60px auto;display:grid;grid-template-columns:3fr 1fr;gap:40px}
+/* 左侧主内容 */
+.main-box{background:#1a1a1a;padding:30px;border-radius:10px;border:1px solid #333}
+.title-h2{font-size:24px;color:#4CAF50;border-left:4px solid #4CAF50;padding-left:12px;margin-bottom:25px}
+.notice-text{line-height:2;font-size:15px;color:#ccc}
+/* 服务器规则 */
+.rule-list li{margin:12px 0;line-height:1.8;color:#ccc;list-style:none}
+/* 入服教程 */
+.tutorial-step{margin:20px 0;padding:15px;background:#222;border-radius:6px}
+/* 右侧侧边栏 */
+.side-box{display:flex;flex-direction:column;gap:30px}
+.side-card{background:#1a1a1a;padding:25px;border-radius:10px;border:1px solid #333}
+/* 底部页脚 */
+.footer{width:100%;padding:40px 0;background:#111;text-align:center;margin-top:80px;border-top:1px solid #222}
+/* 自适应手机 */
+@media(max-width:768px){
+.container{grid-template-columns:1fr}
+.banner h1{font-size:35px}
+.nav-list{display:none}
+}
+</style>
+</head>
+<body>
+<!-- 顶部导航 -->
+<div class="top-nav">
+<div class="logo">MC 纯净Java服务器</div>
+<div class="nav-list">
+<a href="#home">网站首页</a>
+<a href="#announce">官方公告</a>
+<a href="#rule">服内准则</a>
+<a href="#guide">加入教程</a>
+<a href="#contact">联络渠道</a>
+</div>
+</div>
+
+<!-- 首页横幅 -->
+<div class="banner" id="home">
+<h1>1.21.8原版生存 · 纯净公益服务器</h1>
+<p>坚守原版玩法 | 拒绝魔改氪金 | 营造良好游戏氛围</p>
+<div class="ip-box">
+服务器接入地址：play.simpfun.cn:31026
+<button class="copy-btn">一键复制地址</button>
+</div>
+</div>
+
+<!-- 网页主体内容 -->
+<div class="container">
+<div class="main-box">
+<h2 class="title-h2" id="announce">官方最新公告</h2>
+<div class="notice-text">
+1. 本服务器仅Java版本客户端接入游玩，其他游戏版本暂不兼容<br>
+2. 服务器日常维护调整相关安排，均会提前在官方社群统一发布通知<br>
+3. 长期稳定开放运营，致力于打造纯粹休闲的原版生存游玩环境<br>
+4. 欢迎广大MC原版爱好者入驻游玩，一同体验原汁原味的游戏乐趣
+</div>
+
+<h2 class="title-h2">服务器核心特色</h2>
+<div class="notice-text">
+✅ 严格还原游戏原版内容，不添加破坏游戏平衡的各类插件<br>
+✅ 无任何充值消费项目，所有玩家享有完全平等的游玩体验<br>
+✅ 管理团队秉持公正原则，依规处理游戏内各类纠纷问题<br>
+✅ 支持玩家自由建造、结伴生存，自由规划属于自己的游戏玩法
+</div>
+
+<h2 class="title-h2" id="rule">服务器游玩行为规范</h2>
+<ul class="rule-list">
+<li>▪ 游戏内文明交流沟通，严禁出现辱骂、引战、人身攻击等不良言行</li>
+<li>▪ 严禁使用外挂、修改器、透视脚本等一切违规辅助工具</li>
+<li>▪ 禁止恶意损毁他人建筑、私自侵占他人游戏物资与领地</li>
+<li>▪ 禁止利用游戏本身漏洞进行违规刷取物品、卡机制等行为</li>
+<li>▪ 自觉遵守公共秩序，共同维护和谐健康的服务器游玩环境</li>
+</ul>
+
+<h2 class="title-h2" id="guide">新人完整加入流程</h2>
+<div class="tutorial-step">
+<p>1. 准备好我的世界Java版客户端，选择适配的游戏正式版本（1.21.8）</p>
+</div>
+<div class="tutorial-step">
+<p>2. 进入游戏主界面，点击多人游戏选项，选择添加服务器</p>
+</div>
+<div class="tutorial-step">
+<p>3. 填写上方官方服务器接入地址，保存设置后点击进入服务器</p>
+</div>
+<div class="tutorial-step">
+<p>4. 按照游戏内提示完成基础注册验证，即可正常进入游玩</p>
+</div>
+</div>
+
+<!-- 右侧侧边栏 -->
+<div class="side-box">
+<div class="side-card" id="contact">
+<h2 class="title-h2">官方联络方式</h2>
+<div class="notice-text">
+官方交流社群：289537680<br>
+问题反馈渠道：社群内咨询管理<br>
+玩法建议征集：欢迎全体玩家踊跃提出
+</div>
+</div>
+
+<div class="side-card">
+<h2 class="title-h2">游玩温馨提示</h2>
+<div class="notice-text">
+优先熟悉原版生存基础玩法<br>
+合理安排游戏时间，劳逸结合<br>
+遇到游戏问题优先查阅入服须知
+</div>
+</div>
+</div>
+</div>
+
+<!-- 网站底部 -->
+<div class="footer">
+<p>© 2026 我的世界Java服务器 官方网站 版权所有</p>
+<p style="margin-top:15px;color:#666;">本网站为官方对外宣传平台</p>
+</div>
+
+<script>
+// 一键复制服务器地址
+document.querySelector(".copy-btn").addEventListener("click",function(){
+let serverAddr="play.simpfun.cn:31026";
+let input=document.createElement("input");
+input.value=serverAddr;
+document.body.appendChild(input);
+input.select();
+document.execCommand("copy");
+document.body.removeChild(input);
+alert("服务器地址已成功复制！");
+})
+// 电脑端绿色发光旋转跟随鼠标方块，手机自动屏蔽
+(function(){if(/Android|iPhone|iPad|iOS/i.test(navigator.userAgent))return;let d=document.createElement('div');d.style.cssText="position:fixed;width:12px;height:12px;background:#4CAF50;border-radius:4px;pointer-events:none;z-index:99999;box-shadow:0 0 8px #4CAF50,0 0 16px #4CAF50;transition:all 0.05s ease;";document.body.appendChild(d);let a=0,x=0,y=0;document.addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY});setInterval(()=>{a+=2;d.style.left=x+'px';d.style.top=y+'px';d.style.transform=`translate(-50%,-50%) rotate(${a}deg)`},30)})();
+</script>
+</body>
+</html>
